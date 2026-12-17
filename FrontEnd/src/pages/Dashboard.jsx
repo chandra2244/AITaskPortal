@@ -31,6 +31,7 @@ function Dashboard() {
   }
 
   return (
+
     <div className="min-h-screen bg-gray-100">
 
       <Navbar />
@@ -44,9 +45,16 @@ function Dashboard() {
         <div className="md:col-span-2 space-y-5">
 
           {
+
             tasks.map((task) => (
-              <TaskCard key={task.id} task={task} />
+
+              <TaskCard
+                key={task.id}
+                task={task}
+              />
+
             ))
+
           }
 
         </div>
